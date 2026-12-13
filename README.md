@@ -1,5 +1,9 @@
 I like building stuff that remember what it's doing longer than I do 
 
+## Research
+
+[TALLY: Learned Approximately, Proved Exactly](https://doi.org/10.5281/zenodo.25139424) studies why recurrent networks lose track on long sequences even when their weights contain the right rules. The paper measures how errors build up and verifies 53 recovered machines for inputs of any length. [Code and checkpoints](https://github.com/CarlAlbertCode/TALLY)
+
 ## Language model experiments
 
 - [BareGPT](https://github.com/CarlAlbertCode/BareGPT) trains a small PyTorch GPT on a single text file.
